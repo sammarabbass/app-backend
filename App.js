@@ -14,7 +14,7 @@ app.use(cors({
     'https://authentication-1zz3c88jc-sammarabbass-projects.vercel.app', // Aapka frontend domain
     'https://authentication-app-ten-cyan.vercel.app'                     // Aapka dusra frontend domain
   ],
-  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+
   credentials: true,
   allowedHeaders: ["Content-Type", "Authorization"]
 }));
