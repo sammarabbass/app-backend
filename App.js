@@ -8,8 +8,10 @@ const cors = require('cors')
 const app = express();
 connectDB();
 app.use(express.json());
-
-app.use(cors());
+app.use(cors({
+    origin: "https://authentication-app-ten-cyan.vercel.app", // Aapka live frontend URL
+    credentials: true
+}));
 app.use('/api/auth', require('./routes/authRoute'))
 
 app.listen(process.env.PORT, ()=>{
